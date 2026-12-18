@@ -1,5 +1,6 @@
 ﻿package com.example.questfirebase_0181.modeldata
 
+
 data class Siswa(
     val id: Long = 0,
     val nama: String = "",
@@ -15,6 +16,7 @@ data class DetailSiswa(
 )
 
 fun DetailSiswa.toDataSiswa(): Siswa = Siswa(id, nama, alamat, telpon)
+
 fun Siswa.toDetailSiswa(): DetailSiswa = DetailSiswa(id, nama, alamat, telpon)
 
 data class UIStateSiswa(
